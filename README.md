@@ -5,6 +5,8 @@
 
 [![平台](https://img.shields.io/badge/Windows-x64-416a8c)](#试玩版本) [![类型](https://img.shields.io/badge/类型-叙事与探索-557a71)](#游戏简介) [![状态](https://img.shields.io/badge/状态-离线试玩开发中-c49762)](#试玩版本)
 
+<img src="./assets/cover.png" width="100%" alt="今天也要正常下班 标题美术">
+
 </div>
 
 ## 游戏简介
